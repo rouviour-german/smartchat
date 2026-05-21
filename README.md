@@ -105,7 +105,10 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 This project is licensed under the Apache2.0 License - see the [LICENSE](LICENSE) file for details.
 
 ---
-Author: **daniellopez882**
+
+---
+
+---
 
 ---
 
